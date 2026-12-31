@@ -1,0 +1,24 @@
+# The content of each image. The style and the icons live in SVN11X/standards. Never edit an SVG by hand.
+# From a clone of standards: python scripts/diagrams.py build --folder ../entrenamiento/docs/images
+
+diagrams:
+  capture-home:
+    format: capture
+    file: home
+    date: 2026-12-30
+    title: {es: "¿Qué ves al abrir la página?", en: "What do you see on the page?"}
+    alt:
+      es: "La portada del plan de 8 semanas, con los días de cancha, los de recuperación y lo que se controla."
+      en: "The front page of the 8 week plan, with the pitch days, the recovery days and what is tracked."
+
+  eight-weeks:
+    format: compare
+    title: {es: "¿Cómo avanzan las 8 semanas?", en: "How do the 8 weeks move on?"}
+    alt:
+      es: "Cuatro etapas de dos semanas: adaptación, construcción, intensidad controlada y aplicación en el juego."
+      en: "Four stages of two weeks: adapting, building, controlled intensity and using it in the game."
+    cards:
+      - {role: neutral, icon: calendar, es: ["Semanas 1 y 2", "adaptarse"], en: ["Weeks 1-2", "adapt"]}
+      - {role: work, icon: change, es: ["Semanas 3 y 4", "construir"], en: ["Weeks 3-4", "build"]}
+      - {role: highlight, icon: chart, es: ["Semanas 5 y 6", "exigirse"], en: ["Weeks 5-6", "push"]}
+      - {role: ok, icon: sport, es: ["Semanas 7 y 8", "jugar"], en: ["Weeks 7-8", "play"]}

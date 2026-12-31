@@ -1,95 +1,68 @@
-# Plan de Entrenamiento de Futbolito
+[Read this page in English](README.en.md)
 
-Sitio web estático listo para publicar en **GitHub Pages**. Presenta una plataforma simple, visual y responsive para organizar un plan de entrenamiento de futbolito de 8 semanas.
+# Plan de entrenamiento de futbolito
 
-## Qué se mejoró
+Una página web con un plan de 8 semanas para entrenar futbolito, día por día.
 
-- Diseño deportivo moderno con paleta verde cancha, blanco, gris oscuro y acentos de color.
-- Portada principal con objetivo, descripción y llamadas a la acción.
-- Secciones ordenadas: resumen, objetivos, calendario, sesiones, trabajo físico/técnico/táctico, ejercicios, evaluación y recomendaciones.
-- Sesiones de entrenamiento detalladas con:
-  - nombre de la sesión;
-  - objetivo principal;
-  - duración estimada;
-  - materiales;
-  - calentamiento;
-  - parte principal;
-  - ejercicios específicos;
-  - vuelta a la calma;
-  - indicadores de logro;
-  - observaciones del entrenador.
-- Biblioteca de ejercicios con tarjetas visuales y detalles desplegables.
-- Filtros por tipo de entrenamiento: físico, técnico, táctico, mixto y recuperación.
-- Tablas responsivas para calendario, seguimiento y carga semanal.
-- Menú sticky, botón volver arriba, selector de semana y detalles desplegables.
-- Código separado en HTML, CSS y JavaScript sin dependencias externas.
-- SVG locales para funcionar sin depender de imágenes externas.
-- `manifest.webmanifest` y `sw.js` para PWA/offline básico.
+**[Abrir el plan](https://svn11x.github.io/entrenamiento/)**
 
-## Estructura del proyecto
+![La portada del plan de 8 semanas, con los días de cancha, los de recuperación y lo que se controla.](docs/images/capture-home.es.svg)
 
-```text
-entrenamiento-main/
-├── index.html
-├── assets/
-│   ├── css/
-│   │   ├── main.css
-│   │   ├── components.css
-│   │   └── print.css
-│   ├── js/
-│   │   └── app.js
-│   └── img/
-│       ├── favicon.svg
-│       ├── og-cover.svg
-│       └── exercises/
-│           ├── agilidad-lateral.svg
-│           ├── calentamiento.svg
-│           ├── conduccion-zigzag.svg
-│           ├── fuerza-core.svg
-│           ├── movilidad.svg
-│           ├── oficina.svg
-│           ├── pase-pared.svg
-│           ├── pichanga.svg
-│           ├── recuperacion.svg
-│           └── remate.svg
-├── data/
-│   └── plan.json
-├── docs/
-│   └── plan_entrenamiento_futbolito.md
-├── manifest.webmanifest
-└── sw.js
-```
+## La idea en un minuto
 
+Juegas futbolito por gusto y quieres llegar mejor preparado. Cuando llegas a la cancha no sabes qué practicar ni cuánto tiempo.
 
-## Corrección aplicada: detalle máximo de ejercicios
+Con este plan cada día ya está pensado:
 
-Esta versión agrega fichas completas para cada sesión y ejercicio:
+1. **📅 Elige.** Marca en qué semana vas, de la 1 a la 8.
+2. **📋 Revisa.** Abre la sesión del día y mira tiempos, materiales y pasos.
+3. **⚽ Entrena.** Sigue los bloques, desde el calentamiento hasta la vuelta a la calma.
+4. **📝 Anota.** Usa la tabla de seguimiento y cópiala a una planilla.
 
-- Tiempo exacto por bloque.
-- Series, repeticiones, pausas y progresiones por semana.
-- Organización del espacio y cantidad de jugadores.
-- Instrucciones paso a paso.
-- Variantes según nivel, dolor, espacio y cantidad de jugadores.
-- Errores comunes observables.
-- Recomendaciones específicas del entrenador.
-- `data/plan.json` actualizado con el detalle estructurado.
-- `sw.js` actualizado para forzar nueva caché en GitHub Pages.
+## Palabras que vas a encontrar
 
-## Publicar en GitHub Pages
+| Palabra | Qué significa |
+| --- | --- |
+| Futbolito | Fútbol en una cancha chica y con menos jugadores. |
+| Sesión | Lo que se entrena en un día. |
+| Carga | Cuánto esfuerzo exige una sesión. |
+| GitHub Pages | El servicio gratuito de GitHub para publicar sitios web. |
 
-1. Copia el contenido de esta carpeta dentro del repositorio.
-2. Haz commit y push:
+## Inicio rápido
+
+Para usarlo basta con [abrir la página](https://svn11x.github.io/entrenamiento/). No instalas nada.
+
+Si quieres tu propia copia, necesitas [Git](https://git-scm.com/downloads), el programa que descarga el proyecto. Escribe esto en una terminal, la ventana donde se dan órdenes con texto:
 
 ```bash
-git add .
-git commit -m "mejora visual y contenido del plan de futbolito"
-git push
+git clone https://github.com/SVN11X/entrenamiento
+cd entrenamiento
 ```
 
-3. En GitHub, entra a **Settings → Pages**.
-4. En **Build and deployment**, selecciona la rama principal y la carpeta raíz.
-5. Guarda los cambios.
+Después abre el archivo `index.html` en tu navegador. Aparece la misma portada de la imagen de arriba.
 
-## Nota sobre caché
+## Un paso más: qué pasa por dentro
 
-El archivo `sw.js` usa caché local. Si actualizas el sitio y no ves cambios de inmediato, prueba abrirlo en ventana incógnita o borrar caché del navegador. En esta versión se actualizó `CACHE_NAME` para forzar la renovación de archivos.
+![Cuatro etapas de dos semanas: adaptación, construcción, intensidad controlada y aplicación en el juego.](docs/images/eight-weeks.es.svg)
+
+El plan sube la exigencia en cuatro etapas de dos semanas: primero adaptarse, luego construir, después exigirse y al final aplicarlo en el juego. La semana tiene cinco días con opción de cancha y dos de descanso o movilidad suave.
+
+La página son archivos fijos, sin un servidor propio detrás. Tu navegador recuerda la última semana que elegiste. También puedes filtrar sesiones y ejercicios por tipo, como físico o técnico.
+
+El plan es de carácter general y no reemplaza el consejo de un profesional de la salud.
+
+## Para profundizar
+
+| Si quieres | Lee |
+| --- | --- |
+| Leer todas las sesiones en un documento | [Plan completo](docs/plan_entrenamiento_futbolito.md) |
+| Ver la estructura de archivos y cómo publicar | [Referencia](docs/reference.md) |
+| Ver las presentaciones por día | [Carpeta de presentaciones](docs/presentaciones) |
+
+## Contribuir
+
+Puedes abrir un issue, que es un aviso o una pregunta en GitHub, o proponer un cambio.
+
+## Licencia
+
+El proyecto usa la licencia [MIT](LICENSE), que permite usarlo y modificarlo.

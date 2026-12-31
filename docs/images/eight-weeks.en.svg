@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 536" role="img" aria-labelledby="t">
+<title id="t">Four stages of two weeks: adapting, building, controlled intensity and using it in the game.</title>
+<rect width="840" height="536" rx="14" fill="#f8fafc"/>
+<text x="420" y="54" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#0f172a" text-anchor="middle">How do the 8 weeks move on?</text>
+<rect x="20" y="84" width="380" height="206" rx="14" fill="#e2e8f0"/>
+<g transform="translate(210 154)" fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M-40 -32 H40 V40 H-40 Z M-40 -10 H40 M-20 -44 V-24 M20 -44 V-24 M-20 8 H-19 M0 8 H1 M20 8 H21 M-20 24 H-19 M0 24 H1"/></g>
+<text x="210" y="236" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#0f172a" text-anchor="middle">Weeks 1-2</text>
+<text x="210" y="270" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="400" fill="#334155" text-anchor="middle">adapt</text>
+<rect x="440" y="84" width="380" height="206" rx="14" fill="#ffedd5"/>
+<g transform="translate(630 154)" fill="none" stroke="#7c2d12" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M-38 38 L-32 12 L20 -40 L40 -20 L-12 32 Z M8 -28 L28 -8 M-32 12 L-12 32"/></g>
+<text x="630" y="236" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#0f172a" text-anchor="middle">Weeks 3-4</text>
+<text x="630" y="270" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="400" fill="#334155" text-anchor="middle">build</text>
+<rect x="20" y="310" width="380" height="206" rx="14" fill="#fde68a"/>
+<g transform="translate(210 380)" fill="none" stroke="#b45309" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M-42 -40 V40 H44 M-24 24 V4 M-4 24 V-14 M16 24 V-4 M36 24 V-32"/></g>
+<text x="210" y="462" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#0f172a" text-anchor="middle">Weeks 5-6</text>
+<text x="210" y="496" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="400" fill="#334155" text-anchor="middle">push</text>
+<rect x="440" y="310" width="380" height="206" rx="14" fill="#dcfce7"/>
+<g transform="translate(630 380)" fill="none" stroke="#166534" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle r="42"/><path d="M0 -17 L16 -5 L10 14 H-10 L-16 -5 Z M0 -17 V-42 M16 -5 L40 -13 M10 14 L25 34 M-10 14 L-25 34 M-16 -5 L-40 -13"/></g>
+<text x="630" y="462" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#0f172a" text-anchor="middle">Weeks 7-8</text>
+<text x="630" y="496" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="400" fill="#334155" text-anchor="middle">play</text>
+</svg>
